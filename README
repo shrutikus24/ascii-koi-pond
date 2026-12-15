@@ -1,0 +1,192 @@
+# ASCII Sakura Koi Pond Reel
+
+A 32-second animated Japanese koi garden created entirely with Python and ASCII characters.
+
+The animation features a cherry blossom tree, falling sakura petals, swimming koi fish, animated water ripples, lotus flowers, soft reflections, and changing lighting from morning to night.
+
+The final video combines the animated pond with a code-editor-style panel displaying the Python source code, accompanied by background music.
+
+## Features
+
+- Animated Japanese koi pond.
+- Procedurally drawn cherry blossom tree and branches.
+- Falling and drifting sakura petals.
+- Swimming koi fish with animated fins and tails.
+- Dynamic water ripples and reflections.
+- Lotus flowers, lily pads, reeds and a Japanese stone lantern.
+- Day-to-night lighting transitions.
+- ASCII character-based rendering.
+- Code-editor-style video layout.
+- Background music integration.
+
+## Tech Stack
+
+- Python
+- NumPy
+- Pillow (PIL)
+- FFmpeg
+
+## What You Need to Download
+
+### 1. Python
+
+Download Python for Windows:
+
+https://www.python.org/downloads/windows/
+
+Python 3.10 or newer is recommended.
+
+During installation, enable **Add Python to PATH**.
+
+### 2. FFmpeg
+
+FFmpeg is required to render the final MP4 video and combine the soundtrack.
+
+Download FFmpeg:
+
+https://www.gyan.dev/ffmpeg/builds/
+
+For Windows, download a full build, extract it, and add its `bin` directory to your system PATH.
+
+Verify the installation:
+
+```powershell
+ffmpeg -version
+```
+
+### 3. Python Libraries
+
+Open PowerShell or Command Prompt and install:
+
+```powershell
+py -m pip install numpy pillow
+```
+
+These are the external Python libraries required by the project.
+
+## Project Structure
+
+Keep all project files in the same folder:
+
+```text
+sakura-koi-reel/
+│
+├── pond.py          # ASCII pond animation engine
+├── film.py          # Video rendering and code editor layout
+├── music.mp3        # Background soundtrack
+│
+├── preview.png      # Generated preview
+├── cover.jpg        # Automatically generated cover
+└── picture.mp4      # Final rendered video
+```
+
+`preview.png`, `cover.jpg`, and `picture.mp4` are generated outputs.
+
+## Getting Started
+
+### Step 1: Download the project
+
+Download or clone the repository and make sure `pond.py`, `film.py`, and `music.mp3` are together in the same directory.
+
+### Step 2: Install dependencies
+
+```powershell
+py -m pip install numpy pillow
+```
+
+### Step 3: Generate a pond preview
+
+```powershell
+py pond.py preview.png 4
+```
+
+This creates a still image of the pond at the 4-second mark.
+
+### Step 4: Generate a full-layout preview
+
+```powershell
+py film.py preview.png 4
+```
+
+This creates a still frame showing the pond and the code-editor panel.
+
+### Step 5: Render the final video
+
+```powershell
+py film.py
+```
+
+The final video will be saved as:
+
+```text
+picture.mp4
+```
+
+## Video Specifications
+
+| Specification | Details |
+|---|---|
+| Duration | 32 seconds |
+| Resolution | 1080 × 1920 |
+| Frame rate | 30 FPS |
+| Orientation | Vertical (9:16) |
+| Video format | MP4 |
+| Video codec | H.264 |
+| Audio codec | AAC |
+| Audio source | music.mp3 |
+
+## Customization
+
+You can customize the project by editing `pond.py`:
+
+- Change the pond colour palette.
+- Adjust the koi fish paths and swimming speed.
+- Modify the cherry blossom tree and petal movement.
+- Change the lighting and day-to-night transitions.
+- Adjust water ripples and reflections.
+
+The video layout, duration, frame rate, and audio settings can be adjusted in `film.py`.
+
+## Troubleshooting
+
+**Python is not recognized**
+
+Try:
+
+```powershell
+py --version
+```
+
+**Missing NumPy or Pillow**
+
+```powershell
+py -m pip install numpy pillow
+```
+
+**FFmpeg is not recognized**
+
+Make sure FFmpeg's `bin` directory is added to PATH, then restart PowerShell.
+
+**Missing music.mp3**
+
+Keep your soundtrack in the same directory as `film.py`.
+
+**Font error**
+
+The video renderer uses the Windows Consolas font at:
+
+```text
+C:/Windows/Fonts/consola.ttf
+```
+
+Make sure this font is available on your system.
+
+## Credits
+
+Created with Python, NumPy, Pillow and FFmpeg.
+
+A little experiment combining generative art, ASCII animation, Japanese garden aesthetics and creative coding.
+
+If you recreate or customize this project, feel free to share your version!
+
+**Enjoy building your own little digital koi garden.** 🌸

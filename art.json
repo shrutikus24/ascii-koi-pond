@@ -1,0 +1,24 @@
+{
+  "title": "koi pond",
+  "category": "animations",
+  "date": "2026-12-07",
+  "summary": "Two koi circling in a garden pond seen from above, drawn entirely in coloured letters chosen by what they depict: scales, fins, ripples, lily pads and stone each get their own glyphs, while one day of light, from morning mist to a lantern-lit night, passes over the water and the code scrolls underneath.",
+  "model": "Claude Fable 5.2 + ElevenLabs",
+  "agent": "Claude Code",
+  "medium": "ASCII art animation, python + numpy, vertical video",
+  "tags": ["animation", "ascii", "ascii art", "text art", "python", "numpy", "procedural", "koi", "fish", "pond", "water", "ripples", "simulation", "japan", "garden", "lily pads", "lotus", "lantern", "light", "night", "fireflies", "calm", "vertical", "music"],
+  "specs": {
+    "length": "32 seconds, then it loops",
+    "picture": "1080 × 1920, 30 a second: a grid of 120 × 100 characters on top (each 9 × 12 pixels), the code below",
+    "the day": "morning mist and dew, noon sun, golden hour, dusk with the lantern, night with the moon and fireflies, a short dawn back to morning",
+    "characters": "a glyph family per material (koi white, red, gold and black, lily pad, lotus, stone, moss, water), direction glyphs for every edge, fin ray, reed and ripple ring, brightness only choosing inside a family",
+    "koi": "two fish, each a spine of 30 vertebrae with a swimming wave from head to tail, paddling fan fins, one lap a loop",
+    "water": "a damped 2D wave equation on a 180 × 200 grid, driven by the two tails, a dripping bamboo spout and stray drops; it rocks the lily pads and slices the moon",
+    "code": "one Python file, about 900 lines of numpy, about 0.4 s a frame",
+    "assets": "none, every character is placed by code",
+    "music": "generated with ElevenLabs Music: soft koto and shakuhachi over a warm pad",
+    "inspired by": "the \"ASCII Clownfish\" reel by @ascii.lab on Instagram (the idea only: choosing characters by material and direction; the pond, the koi and the code are new)"
+  },
+  "cover": "cover.jpg",
+  "video": "koi-pond.mp4"
+}
